@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 min-h-screen;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 transition-all duration-300 hover:shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-4 py-2 rounded-lg font-medium hover:from-blue-600 hover:to-indigo-700 transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-100 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-200 transition-all duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200;
+  }
+  
+  .progress-slider {
+    @apply w-full h-2 rounded-full appearance-none cursor-pointer;
+  }
+  
+  .progress-slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #4f46e5);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(59, 130, 246, 0.4);
+    border: 2px solid white;
+    transition: transform 0.1s ease;
+  }
+  
+  .progress-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+  }
+  
+  .progress-slider::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #4f46e5);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(59, 130, 246, 0.4);
+    border: 2px solid white;
+    transition: transform 0.1s ease;
+  }
+  
+  .progress-slider::-moz-range-thumb:hover {
+    transform: scale(1.1);
+  }
+  
+  .progress-slider::-webkit-slider-runnable-track {
+    height: 2px;
+    border-radius: 2px;
+  }
+  
+  .progress-slider::-moz-range-track {
+    height: 2px;
+    border-radius: 2px;
+    background: transparent;
+  }
+  
+  .card.dragging {
+    @apply shadow-2xl scale-105;
+  }
+}
+
